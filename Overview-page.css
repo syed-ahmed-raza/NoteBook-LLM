@@ -1,0 +1,1025 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Google Sans", Helvetica, Arial, sans-serif;
+    background: #ffffff;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+.container-nav{
+    width: 95%;
+    margin: 0 auto;
+}
+/* <!---------------- navbar ------------------------- Start --> */
+
+    nav{
+        width: 100%;
+        height: 10vh;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        margin: 0 auto;
+    }   
+    nav .nav-l{
+        width: 50%;
+    
+    }
+    .nav-l img{
+        width: 28%;
+        cursor: pointer;
+    }
+    nav .nav-r{
+        width: 50%;
+        text-align: right;
+    }
+    nav .nav-r a{
+        color: black;
+        margin-left: 20px;
+        font-size: 16 px;
+        text-decoration: dashed;
+    }
+    
+    nav .nav-r a:hover{
+        text-decoration: underline;
+    }
+
+
+/* <!---------------- navbar ------------------------- End --> */
+
+
+/* <!---------------- Centre Heading1 ------------------------- Start --> */
+
+    .c-h{
+        width: 100%;
+        height: 85vh;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        flex-direction: column;
+    }   
+    .c-h .c-l{
+        width: 60%;
+        text-align: center;
+    }
+    .c-l h1{
+        font-size: 88px;
+        font-weight: 500;
+        line-height: 30px;
+        
+    }
+    .c-l h1 span{
+        background: radial-gradient(circle,#7182ff 0,#3cff52 100%);
+        background-clip: text;
+        background-size: 200%;
+        -webkit-text-fill-color: transparent;
+    }
+    .c-h .c-r{
+        width: 60% ;
+        text-align: center;
+    }
+    .c-r p{
+        color:rgb(114, 111, 111);
+        font-size: 24px;
+        margin-bottom: 60px;
+        line-height: 35px;
+        
+    }
+    
+
+/* <!---------------- Centre Heading1 ------------------------- End --> */
+
+
+/* <!---------------- Centre button  ------------------------- Start --> */
+
+    .c-b{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }   
+    .c-b .c{
+        width: 100%;
+        text-align: center;
+    }
+    .c-b .c button{
+        padding: 20px 40px;
+        font-size: 20px;
+        background: #000;
+        border-radius: 15px;
+        color: white;
+        cursor: pointer;
+    }
+    .c-b .c button:hover{
+        background: #000000e4;
+
+
+    }
+
+/* <!---------------- Centre button  ------------------------- End --> */
+
+
+
+/* <!---------------- Centre Heading2 ------------------------- Start --> */
+
+    .c-h-2{
+        width: 100%;
+        display: flex;
+        margin-top: 100px;
+        justify-content: center;
+    }   
+    .c-h-2 .c{
+        width: 100%;
+        text-align: center;
+    }
+    .c h1{
+        font-size: 40px;
+        font-weight: 200;
+    }
+
+/* <!---------------- Centre Heading2 ------------------------- End --> */
+
+
+
+/* <!---------------- left text ,right video1 ------------------------- Start --> */
+
+    .l-t-r-v-1{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 80px;
+
+    }
+    .l-t-1{
+        width: 30%;
+    }
+    .l-t-1 i{
+        font-size: 30px;
+    }
+    .l-t-1 h1{
+        font-size: 24px;
+        color:rgb(0, 0, 0);
+        font-weight: 400;
+        
+    }
+    .l-t-1 p{
+        width: 90%;
+        font-size: 18px;
+        color: rgb(114, 111, 111);
+        line-height: 28px;
+    }
+    .r-v-1{
+        width: 70%;
+    }
+    .r-v-1 img{
+        width: 100%;
+        height: 80vh;
+        border-radius: 30px;
+    }
+/* <!---------------- left text ,right video1 ------------------------- End --> */
+
+
+
+
+
+/* <!---------------- left text ,right video2 ------------------------- Start --> */
+
+    .l-t-r-v-2{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-top: 80px;
+        align-items: center;
+
+
+    }
+    .l-t-2{
+        width: 30%;
+    }
+    .l-t-2 i{
+        font-size: 30px;
+    }
+    .l-t-2 h1{
+        font-size: 24px;
+        color:rgb(0, 0, 0);
+        font-weight: 400;
+
+    }
+    .l-t-2 p{
+        width: 90%;
+        font-size: 18px;
+        color: rgb(114, 111, 111);
+        line-height: 28px;
+    }
+    .r-v-2{
+        width: 70%;
+    }
+    .r-v-2 img{
+        width: 100%;
+        height: 80vh;
+        border-radius: 30px;
+    }
+/* <!---------------- left text ,right video2 ------------------------- End --> */
+
+
+
+
+/* <!---------------- left text ,right video3 ------------------------- Start --> */
+
+    .l-t-r-v-3{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-top: 80px;
+        align-items: center;
+
+
+    }
+    .l-t-3{
+        width: 30%;
+    }
+    .l-t-3 i{
+        font-size: 30px;
+    }
+    .l-t-3 h1{
+        font-size: 24px;
+        color:rgb(0, 0, 0);
+        font-weight: 400;
+        
+    }
+    .l-t-3 p{
+        width: 90%;
+        font-size: 18px;
+        color: rgb(114, 111, 111);
+        line-height: 28px;
+    }
+    .r-v-3{
+        width: 70%;
+    }
+    .r-v-3 img{
+        width: 100%;
+        height: 80vh;
+        border-radius: 30px;
+    }
+
+/* <!---------------- left text ,right video3 ------------------------- End --> */
+
+
+
+
+
+
+/* <!---------------- left text ,right video4 ------------------------- Start --> */
+
+    .l-t-r-v-4{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 80px;
+        margin-bottom: 80px;
+
+    }
+    .l-t-4{
+        width: 30%;
+    }
+    .l-t-4 i{
+        font-size: 40px;
+
+    }
+    .l-t-4 i img{
+        width: 30px;
+    }
+    .l-t-4 h1{
+        font-size: 24px;
+        color:rgb(0, 0, 0);
+        font-weight: 400;
+        
+    }
+    .l-t-4 p{
+        width: 90%;
+        font-size: 18px;
+        color: rgb(114, 111, 111);
+        line-height: 28px;
+    }
+    .r-v-4{
+        width: 70%;
+    }
+    .r-v-4 img{
+        width: 100%;
+        height: 80vh;
+        border-radius: 30px;
+    }
+
+/* <!---------------- left text ,right video4 ------------------------- End --> */
+
+
+
+/* <!---------------- Centre Heading3 ------------------------- Start --> */
+    .bg-color{
+        height: 130vh;
+        background:#F8F8FA;
+    }
+    .c-h-3{
+        width: 100% ;
+        height: 80vh;
+        display: flex;
+        margin-top: 100px;
+        justify-content: center;
+        align-items: flex-end;
+        flex-wrap: wrap;
+    }   
+    .c-h-3 .c{
+        width: 80%;
+    }
+    .c-h-3 .c h1{
+        width: 100%;
+        font-size: 39px;
+        font-weight: 200;
+        text-align: center;
+
+    }
+    .c-h-3 .c p{
+        width: 100%;
+        font-size: 24px;
+        color: rgb(114, 111, 111);
+        text-align: center;
+    }
+    .c-h-3 i{
+        left: 400px;
+        margin-top: 40px;
+        color: white;
+        font-size: 60px;
+        background: #7182ff;
+        padding: 30px;
+        border-radius: 100px;
+        position: relative;
+        
+    }
+    .c-h-3 img{
+        width: 35%;
+        position: absolute;
+        left:410px;
+    }
+
+/* <!---------------- Centre Heading3 ------------------------- End --> */
+
+
+
+/* <!---------------- Centre Heading4 ------------------------- Start --> */
+
+    .c-h-4{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-top: 70px;
+    }   
+    .c-h-4 .c{
+        width: 100%;
+        text-align: center;
+    }
+    .c-h-4 .c h1{
+        font-size: 40px;
+        font-weight: 200;
+        margin-bottom: 80px;
+    }
+
+/* <!---------------- Centre Heading4 ------------------------- End --> */
+
+
+
+
+
+/* <!---------------- Centre Three Cards ------------------------- Start --> */
+
+    .c-t-c{
+        width: 100%;
+        height: 50vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    .c-t-c-1{
+        width: 33%;
+    }
+    .c-t-c-1 i{
+        font-size: 43px;
+        color: #7182ff;
+    }
+    .c-t-c-1 h1{
+        font-size: 24px;
+        font-weight: 400;
+
+    }
+    .c-t-c-1 p{
+        width: 95%;
+        font-size: 18px;
+        color: rgb(114, 111, 111);
+        line-height: 30px;
+    }
+
+/* <!---------------- Centre Three Cards  ------------------------- End --> */
+
+
+/* <!---------------- Centre Three Cards Bottom Italic Text ------------------------- Start --> */
+
+    .c-t-c-b{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }   
+    .c-t-c-b .c-t-c-b-1{
+        width: 100%;
+    }
+    .c-t-c-b-1 p{
+        font-size: 18px;
+        color: rgb(114, 111, 111);
+        font-style: italic;
+    }
+
+/* <!---------------- Centre Three Cards Bottom Italic Text ------------------------- End --> */
+
+
+
+
+
+/* <!---------------- Centre Heading5 ------------------------- Start --> */
+
+    .c-h-5{
+        width: 100%;
+        display: flex;
+        margin-top: 80px;
+        justify-content: center;
+        margin-bottom: 80px;
+    }   
+    .c-h-5 .c{
+        width: 100%;
+        text-align: center;
+    }
+    .c-h-5 .c h1{
+        font-size: 40px;
+        font-weight: 200;
+}
+
+/* <!---------------- Centre Heading5 ------------------------- End --> */
+
+
+
+/* <!---------------- Three cards slide  ------------------------- Start --> */
+
+
+    .body {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .slide-track {
+        width: 100%;
+        display: flex;
+        width: calc(350px * 6);
+        animation: scroll 19s linear infinite;
+        
+    }
+    .slide {
+        width: 350px;
+        background: #F8F8FA;
+        padding: 30px;
+        border-radius: 20px;
+        margin: 10px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items:start;
+        margin-left: 40px;
+        cursor: pointer;
+        justify-content: space-between;
+    }
+    .slide .s-f{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 100px;
+    }
+    .slide .s-f .s-f-l{
+        width: 50%;
+    }
+    .slide .s-f .s-f-r{
+        width: 50%;
+    }
+    .slide .s-f .s-f-r p{
+        font-size: 16px;
+    }
+    .slide img {
+        width: 80px;
+        text-align: end;
+        border-radius: 50%;
+    }
+    .slide p{
+        font-size: 24px;
+        color: rgb(114, 111, 111);
+        text-align: start;
+    }
+
+    @keyframes scroll {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+    }
+
+
+/* <!---------------- Three cards slide  ------------------------- End --> */
+
+
+
+
+/* <!---------------- last content left side two links ------------------------- Start --> */
+
+    .l-c{
+        width: 100%;
+        display: flex;
+        margin-top: 80px;
+        justify-content: center;
+        margin-bottom: 80px;
+        align-items: center;
+    }   
+    .l-c .l-c-l{
+        width: 100%;
+    }
+    .l-c .l-c-l a{
+        text-decoration: none;
+        color: #000;
+        margin-left: 40px;
+    }
+    .l-c .l-c-l a:nth-child(1){
+        font-size: 18px;
+        font-weight: 500;
+    }
+    .l-c .l-c-l a:nth-child(2){
+        font-size: 11px;
+        font-weight: 500;
+
+    }
+
+/* <!---------------- last content left side two links ------------------------- End --> */
+
+
+/* =============================================== */
+/* RESPONSIVE MEDIA QUERIES */
+/* =============================================== */
+
+/* Tablet - Large (1024px and below) */
+@media screen and (max-width: 1024px) {
+    .c-l h1 {
+        font-size: 64px;
+    }
+    
+    .c-r p {
+        font-size: 20px;
+        line-height: 30px;
+    }
+    
+    .c h1 {
+        font-size: 36px;
+    }
+    
+    .l-t-1, .l-t-2, .l-t-3, .l-t-4 {
+        width: 35%;
+    }
+    
+    .r-v-1, .r-v-2, .r-v-3, .r-v-4 {
+        width: 65%;
+    }
+    
+    .r-v-1 img, .r-v-2 img, .r-v-3 img, .r-v-4 img {
+        height: 60vh;
+    }
+    
+    .c-h-3 i {
+        left: 300px;
+    }
+    
+    .c-h-3 img {
+        left: 310px;
+    }
+}
+
+/* Tablet - Medium (768px and below) */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+    
+    nav {
+        height: auto;
+        padding: 15px 0;
+    }
+    
+    .nav-l img {
+        width: 40%;
+    }
+    
+    nav .nav-r a {
+        font-size: 14px;
+        margin-left: 15px;
+    }
+    
+    .c-h {
+        height: auto;
+        padding: 40px 0;
+    }
+    
+    .c-h .c-l {
+        width: 90%;
+    }
+    
+    .c-l h1 {
+        font-size: 48px;
+        line-height: 50px;
+    }
+    
+    .c-h .c-r {
+        width: 90%;
+    }
+    
+    .c-r p {
+        font-size: 18px;
+        line-height: 28px;
+        margin-bottom: 40px;
+    }
+    
+    .c-b .c button {
+        padding: 15px 35px;
+        font-size: 18px;
+    }
+    
+    .c-h-2 {
+        margin-top: 60px;
+    }
+    
+    .c h1 {
+        font-size: 32px;
+    }
+    
+    .l-t-r-v-1, .l-t-r-v-2, .l-t-r-v-3, .l-t-r-v-4 {
+        flex-direction: column;
+        margin-top: 60px;
+    }
+    
+    .l-t-1, .l-t-2, .l-t-3, .l-t-4 {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    
+    .l-t-1 p, .l-t-2 p, .l-t-3 p, .l-t-4 p {
+        width: 100%;
+    }
+    
+    .r-v-1, .r-v-2, .r-v-3, .r-v-4 {
+        width: 100%;
+    }
+    
+    .r-v-1 img, .r-v-2 img, .r-v-3 img, .r-v-4 img {
+        height: 50vh;
+    }
+    
+    .bg-color {
+        height: auto;
+        padding: 60px 0;
+    }
+    
+    .c-h-3 {
+        height: auto;
+        margin-top: 60px;
+    }
+    
+    .c-h-3 .c {
+        width: 95%;
+    }
+    
+    .c-h-3 .c h1 {
+        font-size: 32px;
+    }
+    
+    .c-h-3 .c p {
+        font-size: 20px;
+    }
+    
+    .c-h-3 i {
+        position: static;
+        margin: 40px auto 20px;
+        display: block;
+        width: fit-content;
+    }
+    
+    .c-h-3 img {
+        position: static;
+        width: 60%;
+        margin: 0 auto;
+        display: block;
+    }
+    
+    .c-h-4 {
+        margin-top: 50px;
+    }
+    
+    .c-h-4 .c h1 {
+        font-size: 32px;
+        margin-bottom: 60px;
+    }
+    
+    .c-t-c {
+        height: auto;
+        flex-direction: column;
+    }
+    
+    .c-t-c-1 {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+    
+    .c-t-c-1 p {
+        width: 100%;
+    }
+    
+    .c-t-c-b {
+        flex-direction: column;
+    }
+    
+    .c-t-c-b .c-t-c-b-1 {
+        margin-bottom: 10px;
+    }
+    
+    .c-h-5 {
+        margin-top: 60px;
+        margin-bottom: 60px;
+    }
+    
+    .c-h-5 .c h1 {
+        font-size: 32px;
+    }
+    
+    .slide {
+        width: 300px;
+        padding: 25px;
+    }
+    
+    .slide-track {
+        width: calc(300px * 6);
+    }
+    
+    .l-c {
+        margin-top: 60px;
+        margin-bottom: 60px;
+    }
+    
+    .l-c .l-c-l a {
+        margin-left: 20px;
+    }
+}
+
+/* Mobile - Large (480px and below) */
+@media screen and (max-width: 480px) {
+    .container-nav {
+        width: 90%;
+    }
+    
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    nav .nav-l {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .nav-l img {
+        width: 60%;
+    }
+    
+    nav .nav-r {
+        width: 100%;
+        text-align: center;
+    }
+    
+    nav .nav-r a {
+        margin: 0 10px;
+        font-size: 14px;
+    }
+    
+    .c-l h1 {
+        font-size: 36px;
+        line-height: 40px;
+    }
+    
+    .c-r p {
+        font-size: 16px;
+        line-height: 24px;
+        margin-bottom: 30px;
+    }
+    
+    .c-b .c button {
+        padding: 12px 30px;
+        font-size: 16px;
+    }
+    
+    .c-h-2 {
+        margin-top: 50px;
+    }
+    
+    .c h1 {
+        font-size: 28px;
+    }
+    
+    .l-t-r-v-1, .l-t-r-v-2, .l-t-r-v-3, .l-t-r-v-4 {
+        margin-top: 40px;
+    }
+    
+    .l-t-1 h1, .l-t-2 h1, .l-t-3 h1, .l-t-4 h1 {
+        font-size: 22px;
+    }
+    
+    .l-t-1 p, .l-t-2 p, .l-t-3 p, .l-t-4 p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    
+    .r-v-1 img, .r-v-2 img, .r-v-3 img, .r-v-4 img {
+        height: 40vh;
+        border-radius: 20px;
+    }
+    
+    .bg-color {
+        padding: 40px 0;
+    }
+    
+    .c-h-3 {
+        margin-top: 40px;
+    }
+    
+    .c-h-3 .c h1 {
+        font-size: 26px;
+    }
+    
+    .c-h-3 .c p {
+        font-size: 16px;
+    }
+    
+    .c-h-3 i {
+        font-size: 50px;
+        padding: 25px;
+    }
+    
+    .c-h-3 img {
+        width: 80%;
+    }
+    
+    .c-h-4 {
+        margin-top: 40px;
+    }
+    
+    .c-h-4 .c h1 {
+        font-size: 28px;
+        margin-bottom: 40px;
+    }
+    
+    .c-t-c-1 i {
+        font-size: 38px;
+    }
+    
+    .c-t-c-1 h1 {
+        font-size: 22px;
+    }
+    
+    .c-t-c-1 p {
+        font-size: 16px;
+        line-height: 26px;
+    }
+    
+    .c-t-c-b-1 p {
+        font-size: 16px;
+    }
+    
+    .c-h-5 {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    
+    .c-h-5 .c h1 {
+        font-size: 28px;
+    }
+    
+    .slide {
+        width: 280px;
+        padding: 20px;
+        margin-left: 20px;
+    }
+    
+    .slide-track {
+        width: calc(280px * 6);
+    }
+    
+    .slide p {
+        font-size: 20px;
+    }
+    
+    .slide .s-f {
+        margin-top: 60px;
+    }
+    
+    .slide img {
+        width: 60px;
+    }
+    
+    .l-c {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    
+    .l-c .l-c-l {
+        text-align: center;
+    }
+    
+    .l-c .l-c-l a {
+        margin: 0 15px;
+        display: inline-block;
+    }
+    
+    .l-c .l-c-l a:nth-child(1) {
+        font-size: 16px;
+    }
+}
+
+/* Mobile - Extra Small (360px and below) */
+@media screen and (max-width: 360px) {
+    .c-l h1 {
+        font-size: 32px;
+        line-height: 36px;
+    }
+    
+    .c-r p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    
+    .c-b .c button {
+        padding: 10px 25px;
+        font-size: 14px;
+    }
+    
+    .c h1 {
+        font-size: 24px;
+    }
+    
+    .l-t-1 h1, .l-t-2 h1, .l-t-3 h1, .l-t-4 h1 {
+        font-size: 20px;
+    }
+    
+    .l-t-1 p, .l-t-2 p, .l-t-3 p, .l-t-4 p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    
+    .r-v-1 img, .r-v-2 img, .r-v-3 img, .r-v-4 img {
+        height: 35vh;
+    }
+    
+    .c-h-3 .c h1 {
+        font-size: 22px;
+    }
+    
+    .c-h-3 .c p {
+        font-size: 14px;
+    }
+    
+    .c-h-4 .c h1, .c-h-5 .c h1 {
+        font-size: 24px;
+    }
+    
+    .c-t-c-1 h1 {
+        font-size: 20px;
+    }
+    
+    .c-t-c-1 p {
+        font-size: 14px;
+        line-height: 24px;
+    }
+    
+    .slide {
+        width: 260px;
+    }
+    
+    .slide-track {
+        width: calc(260px * 6);
+    }
+    
+    .slide p {
+        font-size: 18px;
+    }
+}

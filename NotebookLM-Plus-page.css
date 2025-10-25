@@ -1,0 +1,598 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Google Sans", Helvetica, Arial, sans-serif;
+    background: #ffffff;
+    /* box-sizing: border-box; */
+
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+.container-nav{
+    width: 95%;
+    margin: 0 auto;
+}
+/* <!---------------- navbar ------------------------- Start --> */
+
+    nav{
+        width: 100%;
+        height: 10vh;
+        display: flex;
+        justify-content: space-between;
+        /* flex-wrap: wrap; */
+        align-items: flex-end;
+        margin: 0 auto;
+        /* position: fixed; */
+    }   
+    nav .nav-l{
+        width: 50%;
+    
+    }
+    .nav-l img{
+        width: 28%;
+        cursor: pointer;
+    }
+    nav .nav-r{
+        width: 50%;
+        text-align: right;
+    }
+    nav .nav-r a{
+        color: black;
+        margin-left: 20px;
+        font-size: 16 px;
+        text-decoration: dashed;
+        transition: 1s;
+    }
+
+    nav .nav-r a:hover{
+        text-decoration: underline;
+
+    }
+
+
+/* <!---------------- navbar ------------------------- End --> */
+
+
+/* <!---------------- Centre Heading1 ------------------------- Start --> */
+
+    .c-h-1{
+        width: 100%;
+        height: 75vh;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        flex-direction: column;
+    }   
+    .c-h-1 .c-l{
+        width: 80%;
+        text-align: center;
+    }
+    .c-l h1{
+        font-size: 88px;
+        font-weight: 500;
+        line-height: 30px;
+        
+    }
+    .c-l h1 span{
+        background: radial-gradient(circle,#7182ff 0,#3cff52 100%);
+        background-clip: text;
+        background-size: 200%;
+        -webkit-text-fill-color: transparent;
+    }
+    .c-h-1 .c-r{
+        width: 60% ;
+        text-align: center;
+    }
+    .c-r p{
+        color:rgb(114, 111, 111);
+        font-size: 24px;
+        margin-bottom: 60px;
+        line-height: 35px;
+        
+    }
+    
+
+/* <!---------------- Centre Heading1 ------------------------- End --> */
+
+
+
+/* <!---------------- Centre Heading2 ------------------------- Start --> */
+
+    .c-h-2{
+        width: 100%;
+        display: flex;
+        margin-top: 100px;
+        justify-content: center;
+    }   
+    .c-h-2 .c{
+        width: 100%;
+        text-align: center;
+    }
+    .c h1{
+        font-size: 40px;
+        font-weight: 200;
+    }
+
+/* <!---------------- Centre Heading2 ------------------------- End --> */
+
+
+
+/* <!---------------- left right Two Box ------------------------- Start --> */
+    .t-b{
+        width: 100%;
+        /* height: 20vh; */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 40px;
+    }   
+
+    .t-b-l{
+        width: 48%;
+        border: 2px solid rgb(239, 235, 235) ;
+        border-radius: 20px;
+        padding: 40px 0px;
+    }
+  
+    .t-b-l h1{
+        width: 100%;
+        text-align: center;
+    }
+    .t-b-l .p1{
+        width: 100%;
+        text-align: center;
+        background:#F6F7FF;
+        color: #7182FF;
+        padding: 16px 0px;
+        font-size: 17px;
+    }
+   
+    .t-b-l li{
+        width: 100%;
+        display: flex;
+        margin-bottom: 20px;
+        vertical-align: baseline;
+        
+    }
+    .t-b-l .p2{
+        width: 90%;
+        color: #666666;
+        font-size: 18px;
+    }
+    .t-b-l i{
+        color: lightgreen;
+        font-size: 30px;
+        margin-right: 20px;
+    }
+
+    .t-b-r{
+        width: 48%;
+        border: 2px solid black ;
+        border-radius: 20px;
+        padding: 20px 0px;
+        box-shadow: 0px 0px 60px rgb(3, 198, 3);
+        border: green;
+    }
+  
+    .t-b-r h1{
+        width: 100%;
+        text-align: center;
+    }
+    .t-b-r .p1{
+        width: 100%;
+        text-align: center;
+        background:#A2FFAC;
+        color: #000000;
+        padding: 16px 0px;
+        font-size: 17px;
+    }
+    .t-b-r li{
+        width: 100%;
+        display: flex;
+        margin-bottom: 20px;
+        vertical-align: baseline;
+        
+    }
+    .t-b-r .p1 i{
+        font-size: 20px;
+        color: #000000;
+    }
+    .t-b-r .p2{
+        width: 90%;
+        color: #666666;
+        font-size: 18px;
+    }
+    .t-b-r i{
+        color: lightgreen;
+        font-size: 30px;
+        margin-right: 20px;
+
+    }
+    .t-b-r li a{
+        font-size: 12px;
+        color: #7182FF;
+        margin-left: 40px;
+    }
+/* <!---------------- left right Two Box  ------------------------- End --> */
+
+
+
+/* <!---------------- Centre Heading3 ------------------------- Start --> */
+
+    .c-h-3{
+        width: 100%;    
+        display: flex;
+        justify-content: center;
+        margin-top: 150px;
+    }   
+    .c-h-3 .c-h{
+        width: 80%;
+        text-align: center;
+    }
+    .c-h-3 .c-h h1{
+        font-size: 40px;
+        font-weight: 200;
+        }
+
+/* <!---------------- Centre Heading3 ------------------------- End --> */
+
+
+
+/* <!---------------- Centre Three Cards ------------------------- Start --> */
+
+    .c-t-c{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    .c-t-c-1{
+        width: 33%;
+    }
+    .c-t-c-1 img{
+        width: 90%;
+    }
+    .c-t-c-1 h1{
+        font-size: 24px;
+        font-weight: 400;
+        text-align: center;
+
+    }
+    .c-t-c-1 p{
+        width: 95%;
+        font-size: 18px;
+        color: rgb(114, 111, 111);
+        line-height: 30px;
+        text-align: center;
+
+    }
+
+/* <!---------------- Centre Three Cards  ------------------------- End --> */
+
+
+/* <!---------------- Centre Heading4 ------------------------- Start --> */
+
+    .c-h-4{
+        width: 100%;
+        display: flex;
+        margin-top: 80px;
+        justify-content: center;
+        margin-bottom: 80px;
+    }   
+    .c-h-4 .c-h{
+        width: 100%;
+        text-align: center;
+    }
+    .c-h-4 .c-h h1{
+        font-size: 40px;
+        font-weight: 200;
+    }
+
+/* <!---------------- Centre Heading4 ------------------------- End --> */
+
+
+
+/* <!---------------- Three cards slide  ------------------------- Start --> */
+
+
+    .body {
+        width: 100%;
+        display: flex;
+        /* justify-content: center; */
+        /* align-items: center; */
+        overflow: hidden;
+    }
+  
+    .slide-track {
+        width: 100%;
+        display: flex;
+        width: calc(350px * 6);
+        animation: scroll 19s linear infinite;
+        
+    }
+    .slide {
+        width: 100%;
+        border-radius: 20px;
+        margin-left: 60px;
+
+    }
+    .slide img{
+        width: 100%;
+    }
+  
+  
+    @keyframes scroll {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+    }
+
+
+/* <!---------------- Three cards slide  ------------------------- End --> */
+
+/* <!---------------- Centre Heading5 ------------------------- Start --> */
+
+.c-h-5{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}   
+.c-h-5 .c-h{
+    width: 65%;
+    text-align: center;
+}
+.c-h-5 .c-h h1{
+    font-size: 40px;
+    font-weight: 200;
+    margin-bottom: 50px;
+}
+
+/* <!---------------- Centre Heading5 ------------------------- End --> */
+
+/* <!---------------- Centre Three Cards2 ------------------------- Start --> */
+
+.c-t-c-2{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); */
+    cursor: pointer;
+    /* line-height: 50px; */
+    margin-top: 40px;
+    
+}
+.c-t-c-3{
+    width: 23%;
+    background: #F8F8FA;
+    border-radius: 30px;
+    padding: 45px 40px;
+    margin-left: 30px;
+    /* margin-top: 30px; */
+}
+.c-t-c-3 i{
+    font-size: 43px;
+    color: #7182ff;
+}
+.c-t-c-3 h1{
+    width: 70%;
+    font-size: 32px;
+    font-weight: 400;
+
+}
+.c-t-c-3 p{
+    width: 97.5%;
+    font-size: 18px;
+    color: rgb(114, 111, 111);
+    line-height: 30px;
+}
+
+/* <!---------------- Centre Three Cards2  ------------------------- End --> */
+
+
+/* <!---------------- Centre Heading7 ------------------------- Start --> */
+    .bg-color{
+        height: 130vh;
+        background:#F8F8FA;
+    }
+    .c-h-7{
+        width: 100% ;
+        display: flex;
+        margin-top: 100px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }   
+    .c-h-7 .c-h{
+        width: 80%;
+    }
+    .c-h-7 .c-h h1{
+        width: 100%;
+        font-size: 39px;
+        font-weight: 200;
+        text-align: center;
+        margin-top: 100px;
+
+
+    }
+    .c-h-7 .c-h p{
+        width: 100%;
+        font-size: 24px;
+        color: rgb(114, 111, 111);
+        text-align: center;
+    }
+    .c-h-7 img{
+        width: 35%;
+        position: absolute;
+        left:410px;
+        
+        
+    }
+
+/* <!---------------- Centre Heading7 ------------------------- End --> */
+
+
+
+
+
+
+
+
+
+
+
+
+/* <!---------------- last content left side two links ------------------------- Start --> */
+
+    .l-c{
+        width: 100%;
+        display: flex;
+        margin-top: 80px;
+        justify-content: center;
+        margin-bottom: 80px;
+        align-items: center;
+    }   
+    .l-c .l-c-l{
+        width: 100%;
+    }
+    .l-c .l-c-l a{
+        text-decoration: none;
+        color: #000;
+        margin-left: 40px;
+    }
+    .l-c .l-c-l a:nth-child(1){
+        font-size: 18px;
+        font-weight: 500;
+    }
+    .l-c .l-c-l a:nth-child(2){
+        font-size: 11px;
+        font-weight: 500;
+
+    }
+
+/* <!---------------- last content left side two links ------------------------- End --ll-c.l-c
+
+/* ================= RESPONSIVE STYLES ================= */
+
+/* Tablets (max-width: 1024px) */
+@media (max-width: 1024px) {
+    .c-l h1 {
+        font-size: 60px;
+        line-height: 60px;
+    }
+    .c-r p {
+        font-size: 20px;
+        line-height: 30px;
+    }
+    .t-b {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .t-b-l,
+    .t-b-r {
+        width: 90%;
+    }
+    .c-t-c-1 {
+        width: 45%;
+        margin-bottom: 30px;
+    }
+    .c-t-c-3 {
+        width: 45%;
+        margin-bottom: 30px;
+    }
+    .c-h-7 img {
+        width: 50%;
+        position: relative;
+        left: auto;
+        display: block;
+        margin: 30px auto 0;
+    }
+}
+
+/* Mobiles (max-width: 768px) */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 15px 0;
+    }
+    nav .nav-l,
+    nav .nav-r {
+        width: 100%;
+        text-align: center;
+        margin: 10px 0;
+    }
+    .nav-l img {
+        width: 40%;
+    }
+    .c-l h1 {
+        font-size: 40px;
+        line-height: 50px;
+    }
+    .c-r p {
+        font-size: 18px;
+        line-height: 28px;
+        width: 90%;
+        margin: 0 auto 40px;
+    }
+    .c h1,
+    .c-h-3 .c-h h1,
+    .c-h-4 .c-h h1,
+    .c-h-5 .c-h h1 {
+        font-size: 28px;
+    }
+    .t-b-l,
+    .t-b-r {
+        width: 100%;
+    }
+    .c-t-c-1 {
+        width: 100%;
+    }
+    .c-t-c-3 {
+        width: 100%;
+        margin: 15px 0;
+    }
+    .c-h-7 .c-h h1 {
+        font-size: 26px;
+        margin-top: 40px;
+    }
+    .c-h-7 .c-h p {
+        font-size: 18px;
+    }
+    .c-h-7 img {
+        width: 70%;
+    }
+    .l-c .l-c-l a {
+        display: block;
+        margin: 10px 0;
+        text-align: center;
+    }
+}
+
+/* Small Mobiles (max-width: 480px) */
+@media (max-width: 480px) {
+    .c-l h1 {
+        font-size: 32px;
+        line-height: 42px;
+    }
+    .c-r p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    .c-t-c-1 img {
+        width: 100%;
+    }
+    .c-t-c-3 h1 {
+        font-size: 24px;
+    }
+    .c-t-c-3 p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    .c-h-7 img {
+        width: 90%;
+    }
+}
